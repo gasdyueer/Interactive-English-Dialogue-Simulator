@@ -8,7 +8,7 @@ import traceback
 from audio.transcriber import AudioTranscriber  # 修改导入路径
 
 # 初始化转写器
-transcriber = AudioTranscriber(r"E:\AI\funasr_model\sensevoice")
+transcriber = AudioTranscriber(r"models\sensevoice")
 transcriber.load_model_func()
 
 class SimpleHandler(BaseHTTPRequestHandler):

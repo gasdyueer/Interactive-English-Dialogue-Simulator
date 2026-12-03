@@ -2,7 +2,7 @@ import os
 
 class Config:
     def __init__(self):
-        self.model_path = r"E:\AI\funasr_model\sensevoice"
+        self.model_path = r"models\sensevoice"
         self.audio_temp_dir = "_temp_audio"
         self.allowed_audio_dirs = []  # 可配置允许的音频目录
         

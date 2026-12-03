@@ -38,7 +38,7 @@ class MyRequestsTTS(TTSInterface):
         """
         self.base_url = base_url
         # Use provided ref_audio_path or a default if None
-        self.ref_audio = ref_audio_path if ref_audio_path else r"E:\AI\AIGC-models\GPT-Sovits-自训\Okura Risona\slicer_opt\Okura Risona_vocals.wav_0000000000_0000131840.wav" # Consider making this configurable
+        self.ref_audio = ref_audio_path if ref_audio_path else r"models\reference.vocals.wav_0000000000_0000131840.wav" # Consider making this configurable
         self.ref_text = ref_text if ref_text else "乙女理論とその後の周辺 ドラマCD" # Consider making this configurable
         print(f"[MyRequestsTTS] Initialized with URL: {self.base_url}")
         print(f"[MyRequestsTTS] Ref Audio: {self.ref_audio}")

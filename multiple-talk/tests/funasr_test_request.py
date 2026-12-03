@@ -4,7 +4,7 @@ SERVER_URL = "http://localhost:5000/transcribe" # 定义服务器转写接口的
 # --- !! 重要 !! ---
 # 将下面替换成你实际的音频文件路径
 # 这个文件必须已经是服务器期望的原始字节格式 (例如 16kHz, float32, 单声道)
-AUDIO_FILE_PATH = r"E:\somepys\testeverything312\multiple-talk\_temp_audio\tts_0d943f6b-eca0-4d61-a20b-459aa1383748.wav" # <--- 在这里指定你的音频文件路径
+AUDIO_FILE_PATH = r"_temp_audio\sample.wav" # <--- 在这里指定你的音频文件路径
 
 try:
     # 1. 以二进制模式('rb')打开并读取整个音频文件内容
